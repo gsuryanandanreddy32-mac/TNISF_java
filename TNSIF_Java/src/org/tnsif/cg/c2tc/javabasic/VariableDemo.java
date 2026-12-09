@@ -1,6 +1,6 @@
 package org.tnsif.cg.c2tc.javabasic;
 
-public class Variabledemo {
+public class VariableDemo {
 
      int price=490; //instant variable
      void print()
@@ -12,10 +12,9 @@ public class Variabledemo {
      
      
      public static void main(String[] args) {
-    	 Variabledemo obj=new Variabledemo();
+    	 VariableDemo obj=new VariableDemo();
     	 System.out.println(obj.price);//instant var
     	 System.out.println(message);
     	 obj.print();
      }
 	}
-
