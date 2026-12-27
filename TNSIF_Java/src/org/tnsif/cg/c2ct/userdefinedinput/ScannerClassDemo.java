@@ -1,4 +1,4 @@
-package org.thsif.cg.c2ct.userdefinedinput;
+package org.tnsif.cg.c2ct.userdefinedinput;
 import java.util.Scanner;
 public class ScannerClassDemo {
 
