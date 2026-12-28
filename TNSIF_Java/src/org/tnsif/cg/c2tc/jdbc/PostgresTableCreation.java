@@ -1,4 +1,4 @@
-package org.tnisf.cg.c2tc.jdbc;
+package org.tnsif.cg.c2tc.jdbc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
