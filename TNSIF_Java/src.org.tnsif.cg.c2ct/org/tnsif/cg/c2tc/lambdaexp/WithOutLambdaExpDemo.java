@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.lambdaExp;
+package org.tnsif.cg.c2tc.lambdaexp;
 
 @FunctionalInterface
 interface Drawable

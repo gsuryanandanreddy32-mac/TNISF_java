@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.lambdaExp;
+package org.tnsif.cg.c2tc.lambdaexp;
 
 import java.util.function.Consumer;
 import java.util.function.Predicate;
