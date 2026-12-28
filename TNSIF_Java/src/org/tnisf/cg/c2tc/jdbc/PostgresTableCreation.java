@@ -1,7 +1,5 @@
 package org.tnisf.cg.c2tc.jdbc;
 
-import java.sql.*;
-
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;

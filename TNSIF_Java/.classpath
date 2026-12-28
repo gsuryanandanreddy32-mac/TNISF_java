@@ -5,7 +5,7 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry kind="src" path="src.org.tnsif.cg.c2ct"/>
+	<classpathentry kind="src" path="src"/>
 	<classpathentry kind="lib" path="/Users/surya/Downloads/postgresql-42.7.15.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
