@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2ct.userdefinedinput;
+package org.tnsif.cg.c2tc.userdefinedinput;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
